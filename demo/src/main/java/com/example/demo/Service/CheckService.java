@@ -16,4 +16,8 @@ public class CheckService {
         paymentService.payment();
         System.out.println("hii everyone");
     }
+    public void get()
+    {
+        System.out.println("get  method");
+    }
 }
